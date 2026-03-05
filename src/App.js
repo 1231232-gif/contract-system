@@ -1,5 +1,6 @@
 import React, { useState, useMemo, useCallback, useEffect } from 'react';
 import { Search, Plus, BarChart3, FileText, DollarSign, AlertCircle, User } from 'lucide-react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 const initialContracts = [
   {
@@ -1012,6 +1013,7 @@ const App = () => {
 
   return (
     <div style={styles.page}>
+      <SpeedInsights />
       <header style={styles.header}>
         <div style={styles.headerContent}>
           <h1 style={styles.title}>合同台账管理系统</h1>
